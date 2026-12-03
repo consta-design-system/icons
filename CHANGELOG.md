@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.7.2 (03/12/2026)
+- [feat: remove react-transition-group (#60)](https://github.com/consta-design-system/icons/commit/11d6c574ebaaeede12c52ef77ea9e6751814379f) - [@gizeasy](https://github.com/gizeasy)
+
+--------------------
+
 ## v1.7.1 (19/02/2026)
 - [fix(IconFileProgram): fix name (#56)](https://github.com/consta-design-system/icons/commit/0804d5f6443aa7d8479cabebbcc24112e61c9fc4) - [@ShavrinAleksei](https://github.com/ShavrinAleksei)
 
